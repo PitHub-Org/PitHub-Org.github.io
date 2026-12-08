@@ -1,9 +1,4 @@
-/* =========================================================
-   PITHUB WEBSITE STYLESHEET
-   Consolidated styles for shared pages and components
-   ========================================================= */
-
-/* 1. Theme variables */
+/* PitHub colors */
 :root {
     color-scheme: dark;
     --bg: #171717;
@@ -38,7 +33,7 @@ html[data-theme="light"] {
     --team-link-hover: #174b83;
 }
 
-/* 2. Global styles */
+/* Global styles */
 *,
 *::before,
 *::after {
@@ -49,8 +44,6 @@ html {
     scroll-behavior: smooth;
     scroll-padding-top: 80px;
 }
-
-/* Smooth transitions only during manual theme changes */
 
 html.theme-transition,
 html.theme-transition body,
@@ -120,7 +113,7 @@ h3 {
     border: 0;
 }
 
-/* 3. Site header and navigation */
+/* Site header and navigation */
 .site-header {
     position: sticky;
     top: 0;
@@ -275,7 +268,7 @@ html[data-theme="light"] .header-button-primary:hover {
     display: none;
 }
 
-/* 4. Shared buttons and text */
+/* Shared buttons and text */
 .button {
     display: inline-flex;
     align-items: center;
@@ -330,7 +323,7 @@ html[data-theme="light"] .header-button-primary:hover {
     font-size: 1.08rem;
 }
 
-/* 5. Home page: hero and introduction */
+/* Home page: hero and introduction */
 .hero {
     display: grid;
     grid-template-columns: 1fr 1.05fr;
@@ -397,7 +390,7 @@ html[data-theme="light"] .header-button-primary:hover {
     padding-top: 70px;
 }
 
-/* 6. Home page: problem, steps, and technology sections */
+/* Home page: problem, steps, and technology sections */
 .problem-section,
 .tech-section {
     padding: 76px 0;
@@ -522,7 +515,7 @@ html[data-theme="light"] .header-button-primary:hover {
     line-height: 1.4;
 }
 
-/* 7. Screenshots and future call-to-action */
+/* Screenshots and future call-to-action */
 .screenshot-section {
     padding-top: 78px;
     padding-bottom: 85px;
@@ -607,7 +600,7 @@ html[data-theme="light"] .header-button-primary:hover {
     color: rgba(255, 255, 255, 0.82);
 }
 
-/* 8. Shared inner-page heading */
+/* Shared inner-page heading */
 .page-hero {
     padding-top: 85px;
     padding-bottom: 48px;
@@ -617,7 +610,7 @@ html[data-theme="light"] .header-button-primary:hover {
     max-width: 850px;
 }
 
-/* 9. Features page: standard grid and alternating feature list */
+/* Features page: standard grid and alternating feature list */
 .feature-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -644,7 +637,6 @@ html[data-theme="light"] .header-button-primary:hover {
     font-size: 0.95rem;
 }
 
-/* The feature-list layout uses alternating image/text cards. */
 .feature-list {
     display: flex;
     flex-direction: column;
@@ -709,7 +701,7 @@ html[data-theme="light"] .header-button-primary:hover {
     object-fit: cover;
 }
 
-/* 10. FAQ page */
+/* FAQ page */
 .faq-list {
     max-width: 850px;
     padding-bottom: 90px;
@@ -866,7 +858,7 @@ html[data-theme="light"] .header-button-primary:hover {
     text-decoration: underline;
 }
 
-/* 12. Footer */
+/* Footer */
 .site-footer {
     padding: 25px 0;
     background: var(--surface);
@@ -901,7 +893,7 @@ html[data-theme="light"] .header-button-primary:hover {
     color: var(--accent);
 }
 
-/* 13. Responsive layout: tablets and smaller laptops */
+/* Responsive layout: tablets and smaller laptops */
 @media (max-width: 850px) {
     .site-header {
         flex-wrap: wrap;
@@ -978,7 +970,6 @@ html[data-theme="light"] .header-button-primary:hover {
     }
 }
 
-/* 14. Responsive layout: mobile phones */
 @media (max-width: 560px) {
     .site-header {
         gap: 8px;
@@ -1074,7 +1065,6 @@ html[data-theme="light"] .header-button-primary:hover {
     }
 }
 
-/* 15. Reduced-motion preference */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
